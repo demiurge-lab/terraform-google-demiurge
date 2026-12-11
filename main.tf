@@ -21,7 +21,7 @@ locals {
   harness_image = var.harness_image != null ? var.harness_image : (local.pinned == null ? "" : "${local.registry}/demiurge-harness${local.pinned_by.harness}")
   web_image     = var.web_image != null ? var.web_image : (local.pinned == null ? "" : "${local.registry}/demiurge-web${local.pinned_by.web}")
   services = ["compute.googleapis.com", "sqladmin.googleapis.com", "secretmanager.googleapis.com", "servicenetworking.googleapis.com",
-  "iap.googleapis.com", "artifactregistry.googleapis.com", "logging.googleapis.com", "monitoring.googleapis.com", "iam.googleapis.com", "iamcredentials.googleapis.com", "drive.googleapis.com", "dns.googleapis.com"]
+  "iap.googleapis.com", "artifactregistry.googleapis.com", "logging.googleapis.com", "monitoring.googleapis.com", "iam.googleapis.com", "iamcredentials.googleapis.com", "drive.googleapis.com", "sheets.googleapis.com", "dns.googleapis.com"]
 }
 
 data "google_client_config" "current" {}
